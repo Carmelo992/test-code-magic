@@ -1,0 +1,7 @@
+# View Package .gitignore
+/lib/gen_l10n/
+pubspec.lock
+.dart_tool/
+build/
+coverage/
+*.g.dart

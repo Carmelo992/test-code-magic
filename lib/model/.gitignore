@@ -1,0 +1,6 @@
+# Model Package .gitignore
+pubspec.lock
+.dart_tool/
+build/
+coverage/
+*.g.dart

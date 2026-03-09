@@ -1,0 +1,7 @@
+{
+  "@@locale": "en",
+  "appTitle": "Test Code Magic",
+  "hello": "Hello {name}!",
+  "fetchUser": "Fetch User",
+  "loading": "Loading..."
+}
